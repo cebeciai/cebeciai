@@ -1,31 +1,37 @@
+<p align="center">
+  <a href="https://cebeciai.com"><img src="assets/banner.svg" width="100%" alt="cebeci.ai: Merakla üretiyorum."></a>
+</p>
 
-# 💫 About Me:
-- 👋 Hi, I’m @cebecioglu
-🔭 Python<br>⚡ Documentary Photographer
+<p align="center">
+  <a href="https://cebeciai.com"><img src="assets/web.svg" width="160" alt="cebeciai.com"></a>
+  <a href="https://www.instagram.com/cebeci.ai/"><img src="assets/instagram.svg" width="160" alt="Instagram: cebeci.ai"></a>
+  <a href="https://youtube.com/@cebeci_ai"><img src="assets/youtube.svg" width="160" alt="YouTube: cebeci_ai"></a>
+  <a href="https://www.tiktok.com/@cebeci.ai"><img src="assets/tiktok.svg" width="160" alt="TikTok: cebeci.ai"></a>
+</p>
 
+## Merhaba, burası cebeci.ai 👋
 
-## 🌐 Socials:
-[![Facebook](https://img.shields.io/badge/Facebook-%231877F2.svg?logo=Facebook&logoColor=white)](https://facebook.com/mustykte52) [![Instagram](https://img.shields.io/badge/Instagram-%23E4405F.svg?logo=Instagram&logoColor=white)](https://instagram.com/m.cebecioglu) [![Twitter](https://img.shields.io/badge/Twitter-%231DA1F2.svg?logo=Twitter&logoColor=white)](https://twitter.com/mustykte) 
+Yapay zekâyı günlük hayatta işe yarar hâle getiriyorum: videolar çekiyor, denediğim promptları paylaşıyor, ücretsiz araçlar geliştiriyorum.
 
-# 💻 Tech Stack:
-![Python](https://img.shields.io/badge/python-3670A0?style=for-the-badge&logo=python&logoColor=ffdd54) ![Anaconda](https://img.shields.io/badge/Anaconda-%2344A833.svg?style=for-the-badge&logo=anaconda&logoColor=white) ![Django](https://img.shields.io/badge/django-%23092E20.svg?style=for-the-badge&logo=django&logoColor=white) ![Flask](https://img.shields.io/badge/flask-%23000.svg?style=for-the-badge&logo=flask&logoColor=white) ![Apache](https://img.shields.io/badge/apache-%23D42029.svg?style=for-the-badge&logo=apache&logoColor=white) ![MySQL](https://img.shields.io/badge/mysql-%2300f.svg?style=for-the-badge&logo=mysql&logoColor=white) ![SQLite](https://img.shields.io/badge/sqlite-%2307405e.svg?style=for-the-badge&logo=sqlite&logoColor=white) ![Adobe After Effects](https://img.shields.io/badge/Adobe%20After%20Effects-9999FF.svg?style=for-the-badge&logo=Adobe%20After%20Effects&logoColor=white) ![Adobe Photoshop](https://img.shields.io/badge/adobephotoshop-%2331A8FF.svg?style=for-the-badge&logo=adobephotoshop&logoColor=white) ![Adobe Premiere Pro](https://img.shields.io/badge/Adobe%20Premiere%20Pro-9999FF.svg?style=for-the-badge&logo=Adobe%20Premiere%20Pro&logoColor=white) ![Adobe Lightroom](https://img.shields.io/badge/Adobe%20Lightroom-31A8FF.svg?style=for-the-badge&logo=Adobe%20Lightroom&logoColor=white) ![Canva](https://img.shields.io/badge/Canva-%2300C4CC.svg?style=for-the-badge&logo=Canva&logoColor=white) ![NumPy](https://img.shields.io/badge/numpy-%23013243.svg?style=for-the-badge&logo=numpy&logoColor=white) ![TensorFlow](https://img.shields.io/badge/TensorFlow-%23FF6F00.svg?style=for-the-badge&logo=TensorFlow&logoColor=white)
-# 📊 GitHub Stats:
-![](https://github-readme-stats.vercel.app/api?username=cebecioglu&theme=dark&hide_border=false&include_all_commits=true&count_private=false)<br/>
-![](https://github-readme-streak-stats.herokuapp.com/?user=cebecioglu&theme=dark&hide_border=false)<br/>
-![](https://github-readme-stats.vercel.app/api/top-langs/?username=cebecioglu&theme=dark&hide_border=false&include_all_commits=true&count_private=false&layout=compact)
+<sub>🇬🇧 I make AI videos, share the prompts behind them and build free tools for creators.</sub>
 
-## 🐦 Latest Tweet
-[![](https://gtce.itsvg.in/api?username=mustykte)](https://github.com/VishwaGauravIn/github-twitter-card-embed)
+## Ücretsiz araçlarım
 
-### ✍️ Random Dev Quote
-![](https://quotes-github-readme.vercel.app/api?type=horizontal&theme=radical)
+<p align="center">
+  <a href="https://cebeciai.com/index.php?page=uygulamalar%2Fhadi-bil-ucretsiz-canli-bilgi-yarismasi-tv-de-ve-telefonda"><img src="assets/hadi-bil.svg" width="340" alt="Hadi Bil!: TV ve telefonda canlı bilgi yarışması"></a>
+  <a href="https://cebeciai.com/index.php?page=uygulamalar%2Fdatamotion"><img src="assets/datamotion.svg" width="340" alt="DataMotion: Tablonu hareketli grafiklere çevirir"></a>
+  <a href="https://cebeciai.com/index.php?page=uygulamalar%2Fcebeciai-automotion"><img src="assets/automotion.svg" width="340" alt="AutoMotion: Ham videodan altyazılı Reels"></a>
+  <a href="https://cebeciai.com/index.php?page=uygulamalar%2Fmetinden-carousel"><img src="assets/carousel.svg" width="340" alt="Metinden Carousel: Yazını kaydırmalı gönderi yapar"></a>
+  <a href="https://cebeciai.com/index.php?page=uygulamalar%2Freels-kapak"><img src="assets/reels-kapak.svg" width="340" alt="Reels Kapak Stüdyosu: Fotoğrafından dikkat çeken kapak"></a>
+  <a href="https://cebeciai.com/index.php?page=uygulamalar%2Fmotion-studio"><img src="assets/motion-studio.svg" width="340" alt="Motion Studio: Hazır animasyon şablonları"></a>
+</p>
+
+<p align="center">
+  <a href="https://cebeciai.com/index.php?page=uygulamalar"><b>Tüm araçlar</b></a> &nbsp;·&nbsp;
+  <a href="https://cebeciai.com/index.php?page=promptlar"><b>Hazır promptlar</b></a> &nbsp;·&nbsp;
+  <a href="https://cebeciai.com/index.php?page=icerikler"><b>Reels bağlantıları</b></a>
+</p>
 
 ---
-[![](https://visitcount.itsvg.in/api?id=cebecioglu&icon=0&color=0)](https://visitcount.itsvg.in)
 
-<!-- Proudly created with GPRM ( https://gprm.itsvg.in ) -->
-
-<!---
-cebecioglu/cebecioglu is a ✨ special ✨ repository because its `README.md` (this file) appears on your GitHub profile.
-You can click the Preview link to take a look at your changes.
---->
+<p align="center"><i>iyi prompt, daha iyi sonuç :)</i></p>
